@@ -1,11 +1,113 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Scientific Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Hello WOrld</h1>
+
+    <!-- Main Calculator -->
+    <div class="calculator">
+
+        <h1>Scientific Calculator</h1>
+
+        <!-- Calculator Display -->
+        <div class="screen">
+
+            <div id="history"></div>
+
+            <input type="text"
+                   id="display"
+                   value="0"
+                   readonly>
+
+        </div>
+
+        <!-- Calculator Status -->
+        <div class="status">
+            <span id="mode">DEG</span>
+            <span id="shift">SHIFT OFF</span>
+            <span id="alpha">ALPHA OFF</span>
+        </div>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <!-- Function Control Buttons -->
+            <button data-action="shift">SHIFT</button>
+            <button data-action="alpha">ALPHA</button>
+            <button data-action="mode">MODE</button>
+            <button data-action="on">ON</button>
+
+            <!-- Replay and Special Functions -->
+            <button data-action="replay">REPLAY</button>
+            <button data-scientific="inverse">x⁻¹</button>
+            <button data-scientific="square">x²</button>
+            <button data-scientific="sqrt">√</button>
+
+            <!-- Scientific Functions -->
+            <button data-scientific="power">xʸ</button>
+            <button data-scientific="log">log</button>
+            <button data-scientific="ln">ln</button>
+            <button data-scientific="factorial">x!</button>
+
+            <!-- Trigonometry -->
+            <button data-scientific="sin">sin</button>
+            <button data-scientific="cos">cos</button>
+            <button data-scientific="tan">tan</button>
+            <button data-scientific="pi">π</button>
+
+            <!-- Extra Functions -->
+            <button data-scientific="asin">sin⁻¹</button>
+            <button data-scientific="acos">cos⁻¹</button>
+            <button data-scientific="atan">tan⁻¹</button>
+            <button data-scientific="e">e</button>
+
+            <!-- Memory and Editing -->
+            <button data-action="memory-plus">M+</button>
+            <button data-action="memory-minus">M-</button>
+            <button data-action="delete">DEL</button>
+            <button data-action="clear">AC</button>
+
+            <!-- Numbers and Operators -->
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+            <button data-operator="/">÷</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+            <button data-operator="*">×</button>
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+            <button data-operator="-">−</button>
+
+            <button data-number="0">0</button>
+            <button data-number=".">.</button>
+            <button data-action="answer">Ans</button>
+            <button data-operator="+">+</button>
+
+            <!-- Brackets and Equal -->
+            <button data-action="left-bracket">(</button>
+            <button data-action="right-bracket">)</button>
+            <button data-action="sign">(-)</button>
+            <button data-action="calculate">=</button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript Connection -->
+    <script src="sakib.js"></script>
+
 </body>
 </html>

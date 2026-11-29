@@ -1,0 +1,288 @@
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body Design ===== */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #111827;
+    font-family: Arial, sans-serif;
+
+    padding: 20px;
+}
+
+/* ===== Calculator Body ===== */
+.calculator {
+    width: 390px;
+    max-width: 100%;
+
+    background: #374151;
+    padding: 18px;
+
+    border-radius: 18px;
+    border: 2px solid #6b7280;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ===== Heading ===== */
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* ===== Screen Area ===== */
+.screen {
+    background: #cbd5b1;
+    padding: 10px;
+    border-radius: 10px;
+
+    margin-bottom: 12px;
+    border: 3px solid #1f2937;
+}
+
+/* History Display */
+#history {
+    height: 20px;
+    color: #475569;
+    font-size: 13px;
+    text-align: right;
+}
+
+/* Main Display */
+#display {
+    width: 100%;
+    height: 48px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: #111827;
+    font-size: 27px;
+    font-weight: bold;
+
+    text-align: right;
+}
+
+/* ===== Status Area ===== */
+.status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #facc15;
+    font-size: 10px;
+    font-weight: bold;
+
+    margin-bottom: 12px;
+    padding: 0 3px;
+}
+
+/* ===== Buttons Grid ===== */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+/* ===== All Buttons ===== */
+button {
+    height: 42px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #e5e7eb;
+    color: #111827;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 0 #9ca3af;
+    transition: 0.15s;
+}
+
+/* Button Hover */
+button:hover {
+    background: #ffffff;
+}
+
+/* Button Click */
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #9ca3af;
+}
+
+/* ===== SHIFT Button ===== */
+button[data-action="shift"] {
+    background: #facc15;
+    color: #111827;
+}
+
+/* ===== ALPHA Button ===== */
+button[data-action="alpha"] {
+    background: #f87171;
+    color: white;
+}
+
+/* ===== MODE Button ===== */
+button[data-action="mode"] {
+    background: #60a5fa;
+    color: white;
+}
+
+/* ===== ON Button ===== */
+button[data-action="on"] {
+    background: #16a34a;
+    color: white;
+}
+
+/* ===== Scientific Buttons ===== */
+button[data-scientific] {
+    background: #d1d5db;
+    color: #111827;
+    font-size: 13px;
+}
+
+/* ===== Memory Buttons ===== */
+button[data-action="memory-plus"],
+button[data-action="memory-minus"],
+button[data-action="replay"],
+button[data-action="answer"] {
+    background: #9ca3af;
+}
+
+/* ===== Delete and Clear ===== */
+button[data-action="delete"],
+button[data-action="clear"] {
+    background: #dc2626;
+    color: white;
+}
+
+/* ===== Operator Buttons ===== */
+button[data-operator] {
+    background: #2563eb;
+    color: white;
+}
+
+/* ===== Equal Button ===== */
+button[data-action="calculate"] {
+    background: #16a34a;
+    color: white;
+}
+
+/* ===== Bracket Buttons ===== */
+button[data-action="left-bracket"],
+button[data-action="right-bracket"],
+button[data-action="sign"] {
+    background: #64748b;
+    color: white;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 400px) {
+
+    .calculator {
+        padding: 12px;
+    }
+
+    .buttons {
+        gap: 6px;
+    }
+
+    button {
+        height: 38px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+}
+
+
+body {
+    padding: 8px;
+    min-height: 100vh;
+}
+
+.calculator {
+    padding: 12px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 18px;
+     color: #00E5FF;
+}
+
+.screen {
+    padding: 6px;
+    margin-bottom: 7px;
+}
+
+#display {
+    height: 38px;
+    font-size: 23px;
+}
+
+.status {
+    margin-bottom: 7px;
+}
+
+.buttons {
+    gap: 5px;
+}
+
+button {
+    height: 39px;
+    font-size: 16px;
+}
+
+
+/* RGB Button Click Effect */
+
+button {
+    position: relative;
+    overflow: hidden;
+    transition: 0.2s ease;
+}
+
+button:active {
+    transform: scale(0.92);
+
+    background: linear-gradient(
+        90deg,
+        #00bcd4,
+        #7c4dff,
+        #ec407a,
+        #00bcd4
+    );
+
+    background-size: 300% 300%;
+    animation: buttonRGB 0.6s linear;
+    color: white;
+}
+
+@keyframes buttonRGB {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
